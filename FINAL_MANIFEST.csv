@@ -1,0 +1,154 @@
+module,title,print_pages,first_print_page,last_print_page,pages,chunks,words,bytes,duration_s,sha256,file
+frontmatter_preface,Preface,1-8,1,8,8,21,2130,13487277,842.93,deca90c7a5a5e938e3bc6656aa44ab095da91387b5ff0f98b154cdc7d9e74e69,frontmatter_preface.mp3
+ch01_introduction,Chapter 1: Essential Ideas — Introduction,9-9,9,9,1,4,427,2220717,138.77,78144b81ff234225c72e3ddd7d8308ca3da4289587be4d9028417200e22cb7c3,ch01_introduction.mp3
+ch01_section_1_1,1.1 Chemistry in Context,9-12,9,12,4,35,3559,20650413,1290.62,9dcf6b31817651d5dd90f2c59e4bce390deffcd29feb0d8b0e34b36308f99805,ch01_section_1_1.mp3
+ch01_section_1_2,1.2 Phases and Classification of Matter,13-21,13,21,9,68,7240,39477933,2467.34,ea383de7ad24c5f34fcb66639c377e69bf7d2e34df5dc0f9c869ad5797916b98,ch01_section_1_2.mp3
+ch01_section_1_3,1.3 Physical and Chemical Properties,22-24,22,24,3,28,2963,16454445,1028.38,c1e0bb3f772bf20230e51dce73422d097f406482697245309255b17420e73ca8,ch01_section_1_3.mp3
+ch01_section_1_4,1.4 Measurements,25-30,25,30,6,41,4131,24282285,1517.62,f590b66ec77d65f3c39830c5fa14d4baf1dc63187ea9bb8f926b7b6964e90220,ch01_section_1_4.mp3
+ch01_section_1_5,"1.5 Measurement Uncertainty, Accuracy, and Precision",31-38,31,38,8,39,3906,24961197,1560.05,1d5313e61ad2e92843c99144dec149e75342d9d8d61fd3644f0a164786b7238d,ch01_section_1_5.mp3
+ch01_section_1_6,1.6 Mathematical Treatment of Measurement Results,39-58,39,58,20,42,4365,30480429,1905.00,2f65afc0eecd5df8c4caa9d037234dd5a53c72525bc088f51ec3367dcb17071d,ch01_section_1_6.mp3
+ch02_introduction,"Chapter 2: Atoms, Molecules, And Ions — Introduction",59-59,59,59,1,5,496,2972589,185.76,79b60e7f5732a596b3a6161f99a17beb07c314ee5e9fb28ac49ff82fb181ce3c,ch02_introduction.mp3
+ch02_section_2_1,2.1 Early Ideas in Atomic Theory,60-63,60,63,4,29,3042,17356461,1084.75,2b59e5f875a8c1636e30374ea8785f82761cdd277c832624cb185dbe007acac2,ch02_section_2_1.mp3
+ch02_section_2_2,2.2 Evolution of Atomic Theory,64-68,64,68,5,42,4183,23293101,1455.79,e20cac896b351168ec7dfc26482e451e27c037bff2c16c0fe58d96e3cdd48426,ch02_section_2_2.mp3
+ch02_section_2_3,2.3 Atomic Structure and Symbolism,69-76,69,76,8,59,6152,37913517,2369.57,425611a2db1c282cfbb582424dbfa8351f6179aefb63f21a64b8c5b1f2ac7241,ch02_section_2_3.mp3
+ch02_section_2_4,2.4 Chemical Formulas,77-81,77,81,5,43,4527,25358253,1584.86,8d9cff0d2ca69def33835a86feb1e761a798c1528cab2917e99aa5a4d3c84230,ch02_section_2_4.mp3
+ch02_section_2_5,2.5 The Periodic Table,82-86,82,86,5,51,5265,32262957,2016.41,5ff240ca9920181bc364c0891d9b0a22758673b16d6aa85b6f0e1b3503e359e9,ch02_section_2_5.mp3
+ch02_section_2_6,2.6 Ionic and Molecular Compounds,87-92,87,92,6,42,4339,25898925,1618.66,a9136ee5127144554888c5997d90b2d7fe8a43a011a07e77641283217326f5eb,ch02_section_2_6.mp3
+ch02_section_2_7,2.7 Chemical Nomenclature,93-114,93,114,22,38,3699,22934061,1433.35,e4aa2daeee90d294f4157837091fbea357443e04cca7b9cc8134d9e2e708ac56,ch02_section_2_7.mp3
+ch03_introduction,Chapter 3: Composition Of Substances And Solutions — Introduction,115-115,115,115,1,4,352,1880877,117.53,de10cfca6f709644bcdd34b81a3af809012c6b8f91a4df3a15d5050c841ac401,ch03_introduction.mp3
+ch03_section_3_1,3.1 Formula Mass and the Mole Concept,115-125,115,125,11,68,7119,45092781,2818.27,7be523ca090a80f58ba85fded4b53127a169eb6c0c8b2092d634b190ecea3572,ch03_section_3_1.mp3
+ch03_section_3_2,3.2 Determining Empirical and Molecular Formulas,126-132,126,132,7,34,3436,25889325,1618.06,97c76beff74b10890b403e892ffc8a8500dd60b2a6250b637dcb1bcab7bbd692,ch03_section_3_2.mp3
+ch03_section_3_3,3.3 Molarity,133-139,133,139,7,42,4195,27398829,1712.40,2a969320a7cfb13664487bcc4dd4a7b7b53d5abc69412dfc4610fa84a5c3d2dd,ch03_section_3_3.mp3
+ch03_section_3_4,3.4 Other Units for Solution Concentrations,140-154,140,154,15,26,2770,18081837,1130.09,09aebf145ee89247a4ee01246f07715512912d11748281b073c28ab191565772,ch03_section_3_4.mp3
+ch04_introduction,Chapter 4: Stoichiometry Of Chemical Reactions — Introduction,155-155,155,155,1,4,368,2174253,135.86,ac6fadc6c91dba8dc7336edb06b88850e9ecb71ddda74001158b52dee328b459,ch04_introduction.mp3
+ch04_section_4_1,4.1 Writing and Balancing Chemical Equations,156-161,156,161,6,41,4212,28646445,1790.38,9adc5dc9390f1c9120e812065ff804a7807d7a4559bca4c669ce4c7362e77674,ch04_section_4_1.mp3
+ch04_section_4_2,4.2 Classifying Chemical Reactions,162-174,162,174,13,84,8594,59900589,3743.76,17a260678ea87a916442bf35d166b13d817810de2778fa20966030d301697fea,ch04_section_4_2.mp3
+ch04_section_4_3,4.3 Reaction Stoichiometry,175-179,175,179,5,32,3279,21872685,1367.02,2d77d0064533b3654e2cba4f01f809b0ca0f6d861c1a00946da6560e81149eea,ch04_section_4_3.mp3
+ch04_section_4_4,4.4 Reaction Yields,180-184,180,184,5,35,3573,22338093,1396.10,21eda616ef16af1ade44fbe5a07a3c970876f2d846c3582fa8ffc35069ba6499,ch04_section_4_4.mp3
+ch04_section_4_5,4.5 Quantitative Chemical Analysis,185-204,185,204,20,34,3561,23806125,1487.86,2135f17bc82115c406ac1e57825e6cdb018d23549551a1928fe402ca47f7dfdb,ch04_section_4_5.mp3
+ch05_introduction,Chapter 5: Thermochemistry — Introduction,205-205,205,205,1,4,384,2419629,151.20,57a6b6ee97de6e21e25f1503665b3f8355585395931f1b005d8b40e22f7ec137,ch05_introduction.mp3
+ch05_section_5_1,5.1 Energy Basics,206-213,206,213,8,65,6722,38063277,2378.93,1fa7c2c101d2c410e0d65fbed426fd229db00f5754017d0ed0dca5fa3c7556a3,ch05_section_5_1.mp3
+ch05_section_5_2,5.2 Calorimetry,214-224,214,224,11,80,8240,48854061,3053.35,4aa59ec1890e2be7e3596249bb93d844f2ff98cebec6bdd714f859b0cf1aefad,ch05_section_5_2.mp3
+ch05_section_5_3,5.3 Enthalpy,225-248,225,248,24,122,12433,70737837,4421.09,464e9f7b3101f2b10f382010da8d109b666bb132513ff473f36e68f214c2864e,ch05_section_5_3.mp3
+ch06_introduction,Chapter 6: Electronic Structure And Periodic Properties Of Elements — Introduction,249-249,249,249,1,3,332,1886637,117.89,45190e16687e3784d8a2e4e20ad3d263b6916c55065cb9af493ed4ba8dd7f424,ch06_introduction.mp3
+ch06_section_6_1,6.1 Electromagnetic Energy,250-261,250,261,12,109,11339,64950189,4059.36,00c93d8832ebd120eef8ce685ea2b4e7789237c79a3d965a0f9a9db1abadfbe2,ch06_section_6_1.mp3
+ch06_section_6_2,6.2 The Bohr Model,262-265,262,265,4,38,3840,22352301,1396.99,e8dd7572f81179dba3c04180c1e22f06b9b7819685949ee0ab567c1f62ad5728,ch06_section_6_2.mp3
+ch06_section_6_3,6.3 Development of Quantum Theory,266-277,266,277,12,85,8520,46568493,2910.50,08c0128f08b89e73dc5d3fd66d33bb779676f89f14c79efef726e51d1f284d26,ch06_section_6_3.mp3
+ch06_section_6_4,6.4 Electronic Structure of Atoms (Electron Configurations),278-286,278,286,9,62,6460,39381933,2461.34,f678afcac4e2d1f824d0d4addbb22152eab4b7a2fa7ec3c4884edd4eb9b18cb1,ch06_section_6_4.mp3
+ch06_section_6_5,6.5 Periodic Variations in Element Properties,287-306,287,306,20,61,6442,38719917,2419.97,d99ebd3a7a5893559229ca4fdc990d347714af9dfa0e8a58ab85fbc8f73fa2b9,ch06_section_6_5.mp3
+ch07_introduction,Chapter 7: Chemical Bonding And Molecular Geometry — Introduction,307-307,307,307,1,4,372,2305581,144.07,ac0cf690bba142700f6687da77d05d935c4913b417665a09591ed6ba9fecbdb1,ch07_introduction.mp3
+ch07_section_7_1,7.1 Ionic Bonding,307-310,307,310,4,25,2589,16328493,1020.50,e7c8cc290314653feebb821aa1677aae1b3cac87dd5dadc15df2589cb5291c91,ch07_section_7_1.mp3
+ch07_section_7_2,7.2 Covalent Bonding,311-315,311,315,5,37,3848,22197549,1387.32,f14abf65f46da958bf128dcaae0f1f6fdb6628dfd3003a9560f05a2cf92284e9,ch07_section_7_2.mp3
+ch07_section_7_3,7.3 Lewis Symbols and Structures,316-325,316,325,10,57,5934,34858029,2178.60,561e28d0ef9f559d7de91556510119a4a49d0ca770dd27d51d5059a47c9bd2cc,ch07_section_7_3.mp3
+ch07_section_7_4,7.4 Formal Charges and Resonance,326-329,326,329,4,26,2633,14948013,934.22,7b680a96eb85c6a2d0924859f35539df0c8e6ce877c7b7e28c92a1515851f139,ch07_section_7_4.mp3
+ch07_section_7_5,7.5 Strengths of Ionic and Covalent Bonds,330-336,330,336,7,47,4731,31675053,1979.66,21ef9cc783006def54dfaccceb50698d7feb30389e7de68dff6ad6616294de0f,ch07_section_7_5.mp3
+ch07_section_7_6,7.6 Molecular Structure and Polarity,337-366,337,366,30,106,10877,62122029,3882.60,bfd8f446b28d7b0a7f8907022001cf79966d4b671ba3ce8a93dd5799960e147c,ch07_section_7_6.mp3
+ch08_introduction,Chapter 8: Advanced Theories Of Covalent Bonding — Introduction,367-367,367,367,1,5,468,2659245,166.18,731b39c5a1584fa2688880c4473cb8ac87a54e5385aaf2072633bc53ff63c124,ch08_introduction.mp3
+ch08_section_8_1,8.1 Valence Bond Theory,368-370,368,370,3,32,3245,17918253,1119.86,311eec794ecd32d3f1ab3b16bafb3bbdbd10967f807fff3afe4ad6c984a21930,ch08_section_8_1.mp3
+ch08_section_8_2,8.2 Hybrid Atomic Orbitals,371-380,371,380,10,74,7612,43767213,2735.42,1598be1d4abafbe206c08adf01f0e91c53b0fccae23fd80c542d045b17630d16,ch08_section_8_2.mp3
+ch08_section_8_3,8.3 Multiple Bonds,381-383,381,383,3,27,2807,15807789,987.96,74995b3fa8e1faf0660b2d4960054eb0c314410da9fe32ae70f8ab31e9c30d33,ch08_section_8_3.mp3
+ch08_section_8_4,8.4 Molecular Orbital Theory,384-404,384,404,21,100,10372,59734701,3733.39,c64c687d99208bca056e619c3791bbf8363ed96b7d9074eaeb361f60774a652b,ch08_section_8_4.mp3
+ch09_introduction,Chapter 9: Gases — Introduction,405-405,405,405,1,4,342,1853997,115.85,04cd3de823dbba6e55b1051e277063baaeecd7e266d3e5a312f5607500d93a4a,ch09_introduction.mp3
+ch09_section_9_1,9.1 Gas Pressure,405-413,405,413,9,51,5317,30826029,1926.60,c49392eaac04191d4ebd75e6af9a76e19e86294dd1430db2dd43aed2ca8ae8de,ch09_section_9_1.mp3
+ch09_section_9_2,"9.2 Relating Pressure, Volume, Amount, and Temperature: The Ideal Gas Law",414-425,414,425,12,78,8326,48279981,3017.47,a7ffdd13398f69d855d9e4a6c529ba67cfcdc32f11bc94c4ec052d091db21890,ch09_section_9_2.mp3
+ch09_section_9_3,"9.3 Stoichiometry of Gaseous Substances, Mixtures, and Reactions",426-437,426,437,12,77,7939,49895853,3118.46,fbff2b62a9594a7ed0cfb9b2fbd7c8cd084dfd9df873a329e03076c7a0e20a1c,ch09_section_9_3.mp3
+ch09_section_9_4,9.4 Effusion and Diffusion of Gases,438-441,438,441,4,33,3439,20791725,1299.46,de302168d2c53ab13cdd96819b0c410a658c4691012d10cbf73a8338383679a9,ch09_section_9_4.mp3
+ch09_section_9_5,9.5 The Kinetic-Molecular Theory,442-446,442,446,5,38,4001,22552749,1409.52,f72456a91786d84df7ab946736a039c0247db3bb4c7825cf0a7f732790ca674c,ch09_section_9_5.mp3
+ch09_section_9_6,9.6 Non-Ideal Gas Behavior,447-462,447,462,16,30,2930,17295405,1080.94,6f7eb3ec4bf4ffa48e00b653c4f615ca31220aacd63508f89ef240b7f8d5c7f7,ch09_section_9_6.mp3
+ch10_introduction,Chapter 10: Liquids And Solids — Introduction,463-463,463,463,1,4,427,2352429,147.00,51fa5dddb9b6e5334ba2af4ed6bdfa5088aadfce31bc6858a524ad5faa6207a9,ch10_introduction.mp3
+ch10_section_10_1,10.1 Intermolecular Forces,464-474,464,474,11,92,9515,53547693,3346.70,3b5c03ad4eb4db624470709185f3e51ad2cfd19e277f78634e963ce5c0fbc190,ch10_section_10_1.mp3
+ch10_section_10_2,10.2 Properties of Liquids,475-479,475,479,5,44,4503,24364845,1522.78,79e56bec9fec64dcbaa9923e03438804adf1f93e79909e24b42cf268051f8bf4,ch10_section_10_2.mp3
+ch10_section_10_3,10.3 Phase Transitions,480-489,480,489,10,68,7074,42875565,2679.70,116c160a17695217d004abf9295c73b5cebb2b45000cd178867628a8e4a04477,ch10_section_10_3.mp3
+ch10_section_10_4,10.4 Phase Diagrams,490-496,490,496,7,52,5113,29170605,1823.14,2c1eb75d78f7fd274a5c5f9bef64a350e3a8f97146ef8ca2572d0e5e4dfc692b,ch10_section_10_4.mp3
+ch10_section_10_5,10.5 The Solid State of Matter,497-502,497,502,6,40,4115,24099501,1506.19,009053cd879147e4b08b0dd01696fa99595bc7e56c0ae850681e0fc9f66c2c54,ch10_section_10_5.mp3
+ch10_section_10_6,10.6 Lattice Structures in Crystalline Solids,503-532,503,532,30,119,12273,68035245,4252.18,a973b46b5374890a87cadb8e5d0c635f017f407bd16aeaa20793c88d4827cbc3,ch10_section_10_6.mp3
+ch11_introduction,Chapter 11: Solutions And Colloids — Introduction,533-533,533,533,1,4,339,2060973,128.78,4b23fc441480ae450afe770842aa186ea4665914aff2d344c28a0a5bb7f94a93,ch11_introduction.mp3
+ch11_section_11_1,11.1 The Dissolution Process,533-537,533,537,5,30,3083,17948205,1121.74,06ef3d0b2e3e2c8471201a542c3559bde71a89e69517520ce3294e3254dadd84,ch11_section_11_1.mp3
+ch11_section_11_2,11.2 Electrolytes,538-539,538,539,2,19,1957,11751597,734.45,20decad3c2bc9c8a6a20d276ff816db6d20aac4665a68dc2e4c5bae7fdd01367,ch11_section_11_2.mp3
+ch11_section_11_3,11.3 Solubility,540-548,540,548,9,52,5375,32407341,2025.43,3c8264c861664586503a03c9ab779657983782e255263ae970275c5e620cc31f,ch11_section_11_3.mp3
+ch11_section_11_4,11.4 Colligative Properties,549-567,549,567,19,108,11101,71328045,4457.98,f77e538f125a8cd124a7af151c544464d003d2fcab7341bf8030e8e0b67c290f,ch11_section_11_4.mp3
+ch11_section_11_5,11.5 Colloids,568-584,568,584,17,40,4229,24423597,1526.45,8cc492cf28f06494897de98a9263646f58c93f1da22b8b799f0b9d4565ce8303,ch11_section_11_5.mp3
+ch12_introduction,Chapter 12: Kinetics — Introduction,585-585,585,585,1,5,408,2144685,134.02,292eb89a17124aed8b639dcd3ba1be379717ca8bc4494705f8e436e34f69db27,ch12_introduction.mp3
+ch12_section_12_1,12.1 Chemical Reaction Rates,586-590,586,590,5,42,4206,26849709,1678.08,ee1947edbb599394c6f2ec280c66ae0edba120fc14529c89e738dd996be7a52f,ch12_section_12_1.mp3
+ch12_section_12_2,12.2 Factors Affecting Reaction Rates,591-592,591,592,2,17,1778,9913773,619.58,e2140dc3a3aa4f1e3e72dfb7ad42b459557a603c90dc873f94d5fac215013db0,ch12_section_12_2.mp3
+ch12_section_12_3,12.3 Rate Laws,593-599,593,599,7,48,4632,33346989,2084.16,3a7d7d4f35c0d773fbaeb73d4102ef64876ed9a61038e2c17cf68713c20dc56b,ch12_section_12_3.mp3
+ch12_section_12_4,12.4 Integrated Rate Laws,600-609,600,609,10,54,5607,39863469,2491.44,1a93a2c894c5073c5a368d01e81acb0c0f7bcdd610a464d9340742aa2f7d0e77,ch12_section_12_4.mp3
+ch12_section_12_5,12.5 Collision Theory,610-614,610,614,5,45,4651,28823853,1801.46,83943e9278e1ad6c6d9e187d8f003a151b2baab0ad3024432c624d6743e80927,ch12_section_12_5.mp3
+ch12_section_12_6,12.6 Reaction Mechanisms,615-618,615,618,4,29,2849,18677421,1167.31,4bd18ad37ba9dbbebcda6717ad403059cd84e55a72debed69274a5384e421d91,ch12_section_12_6.mp3
+ch12_section_12_7,12.7 Catalysis,619-642,619,642,24,52,5256,30553005,1909.54,4e8342a86c89e9f71b9730a3139ffe8877eead83e6fe09ba4f5ca22a5ed863c3,ch12_section_12_7.mp3
+ch13_introduction,Chapter 13: Fundamental Equilibrium Concepts — Introduction,643-643,643,643,1,6,549,3023661,188.95,e3a08a5e632c386ae2e015e2f86ca5960d15ab877ba0db9d619e3668ae7b8d3b,ch13_introduction.mp3
+ch13_section_13_1,13.1 Chemical Equilibria,643-645,643,645,3,18,1802,10050861,628.15,55faadd8c97ab5b0dde0b8985875662153dc6fac5d96156e194c7576d7dd3108,ch13_section_13_1.mp3
+ch13_section_13_2,13.2 Equilibrium Constants,646-654,646,654,9,48,4863,38393517,2399.57,1e109a340ab234b49c92694b744aeed95aa2140679009a3f404f23496e66e7c9,ch13_section_13_2.mp3
+ch13_section_13_3,13.3 Shifting Equilibria: Le Châtelier’s Principle,655-660,655,660,6,47,4876,29687085,1855.42,bb572516ed69bd2bc282ff201664f0a8193dcfb9acb3bfd46c6329397ee77aa9,ch13_section_13_3.mp3
+ch13_section_13_4,13.4 Equilibrium Calculations,661-678,661,678,18,40,4216,35135661,2195.95,f0f2992eac27515ab6367bc57b56e97e0e1895de5ffd2bfedf807f79361725a7,ch13_section_13_4.mp3
+ch14_introduction,Chapter 14: Acid-Base Equilibria — Introduction,679-679,679,679,1,3,255,1520301,94.99,278fcea32b9b31a3746768a7a7df354fd3c86f936f9b3437b992fd12958d3288,ch14_introduction.mp3
+ch14_section_14_1,14.1 Brønsted-Lowry Acids and Bases,679-682,679,682,4,22,2161,16859949,1053.72,a55edb0711c1b15b43d997dbe806caf07ec4e653c21e9ac9c0458c4d9e728189,ch14_section_14_1.mp3
+ch14_section_14_2,14.2 pH and pOH,683-687,683,687,5,34,3526,23511213,1469.42,87da5a6c0e3b3c6629addd8a075bd424df747eb6df589fb9c6aca47f0e4e8f9e,ch14_section_14_2.mp3
+ch14_section_14_3,14.3 Relative Strengths of Acids and Bases,688-701,688,701,14,93,9447,67676205,4229.74,76204670faa5659bbb1b0f63ce4de48d32fc8e1d711d509e8739604194784401,ch14_section_14_3.mp3
+ch14_section_14_4,14.4 Hydrolysis of Salts,702-706,702,706,5,22,2104,15484461,967.75,a76ddeeb584da3d4ffa6ba7b4f1cd01fe7ade04ef0992205e25c9074361c4eb1,ch14_section_14_4.mp3
+ch14_section_14_5,14.5 Polyprotic Acids,707-709,707,709,3,14,1325,12530349,783.12,cf3baae9b17545ca01b387c2f8d6ffbab2213f27edcfe2f146f3ca7654ef980b,ch14_section_14_5.mp3
+ch14_section_14_6,14.6 Buffers,710-715,710,715,6,42,4241,28108461,1756.75,ec1fc6ddbf5cb51bff21aa96e6c9bd7df183ac6d3d040831b57cce931d2c615c,ch14_section_14_6.mp3
+ch14_section_14_7,14.7 Acid-Base Titrations,716-732,716,732,17,48,4834,30629037,1914.29,789d1417834eaee4292ebdce25bd4c89c4fbdffb84c47eddda35eed1b20d4105,ch14_section_14_7.mp3
+ch15_introduction,Chapter 15: Equilibria Of Other Reaction Classes — Introduction,733-733,733,733,1,4,433,2448429,153.00,84726a6b2f5d5a74d9b4beb2cc5bf8ca039d8b23975fe4806ec6f6c7835ca682,ch15_introduction.mp3
+ch15_section_15_1,15.1 Precipitation and Dissolution,733-746,733,746,14,80,8139,61096365,3818.50,95234c772071479224f46bc1dcdc1e0255ea821fead21e2c81671cfd68004b0d,ch15_section_15_1.mp3
+ch15_section_15_2,15.2 Lewis Acids and Bases,747-750,747,750,4,23,2317,15931437,995.69,946ae2e1dad52dd8b9649f52d3258af5bc324ec1adaf574c6d296938c0715f1f,ch15_section_15_2.mp3
+ch15_section_15_3,15.3 Coupled Equilibria,751-766,751,766,16,31,3189,23790381,1486.87,963fdce80f891ef0f37a91f3f4de7b3ab314320698d650fa513ed2a68446db14,ch15_section_15_3.mp3
+ch16_introduction,Chapter 16: Thermodynamics — Introduction,767-767,767,767,1,3,310,1805613,112.82,e0cee71a0303be8f7b151f4769049bf117657a7cdd64fb21b2e0c6edaec1982a,ch16_introduction.mp3
+ch16_section_16_1,16.1 Spontaneity,767-770,767,770,4,26,2753,15471021,966.91,1396e7d70ddcf76deefdca7b3cb52c0a732b0fe9d2a2af39c4f4f6201ef60ff0,ch16_section_16_1.mp3
+ch16_section_16_2,16.2 Entropy,771-775,771,775,5,49,5111,28599597,1787.45,7fe8c85eaf3c865a8cf19e7504add73ef86a4534d002b039f117b1b6f2511a53,ch16_section_16_2.mp3
+ch16_section_16_3,16.3 The Second and Third Laws of Thermodynamics,776-779,776,779,4,20,1995,15868845,991.78,c4841724f16068d0fa5878aae814336a00bfe9faf96f94d5c7ca0ceacbf3f0d4,ch16_section_16_3.mp3
+ch16_section_16_4,16.4 Free Energy,780-800,780,800,21,73,7224,53254701,3328.39,b9271ffc568dfc3eb37e21e5ddc6713ae4dbf927740da7e4b48a3eaecd7c4ff9,ch16_section_16_4.mp3
+ch17_introduction,Chapter 17: Electrochemistry — Introduction,801-801,801,801,1,3,328,1920813,120.02,dfa132343cc2a30d0ee885ecf21ceaeff16f6bb6df7e137ef69b466323a9854e,ch17_introduction.mp3
+ch17_section_17_1,17.1 Review of Redox Chemistry,801-804,801,804,4,17,1746,14318253,894.86,2424542ec53502dfa6dfddff9c4e918da189d64a6fc8393f6f62ff9a31a51fd8,ch17_section_17_1.mp3
+ch17_section_17_2,17.2 Galvanic Cells,805-807,805,807,3,33,3171,19070253,1191.86,180d931ca3be09de06e1588d49e30b85d119c06318ef971e32a5563c31dde143,ch17_section_17_2.mp3
+ch17_section_17_3,17.3 Electrode and Cell Potentials,808-813,808,813,6,34,3396,23814189,1488.36,47654451dfcdad6d7750739dd284eb5e3a039324193751f2758fed99717d128d,ch17_section_17_3.mp3
+ch17_section_17_4,"17.4 Potential, Free Energy, and Equilibrium",814-817,814,817,4,21,2064,16123437,1007.69,6e2630c9fa166544d847bf926e22d108f2bee644d585316c1049efaf6989f6db,ch17_section_17_4.mp3
+ch17_section_17_5,17.5 Batteries and Fuel Cells,818-823,818,823,6,51,5035,28736685,1796.02,e7af81c7346a90a202175ab35732e7fe3599e69ec4adca025af94fbae59305aa,ch17_section_17_5.mp3
+ch17_section_17_6,17.6 Corrosion,824-826,824,826,3,23,2343,13405485,837.82,724d587f221a30723f428a6d635c9e8e67e92fdf3d4416e1e1bb28e0607072a3,ch17_section_17_6.mp3
+ch17_section_17_7,17.7 Electrolysis,827-838,827,838,12,30,3129,19874349,1242.12,a139b6a02a7c455634694034d5e126e052821665b0e9fa8bc6dd59e363c75b9d,ch17_section_17_7.mp3
+ch18_introduction,"Chapter 18: Representative Metals, Metalloids, And Nonmetals — Introduction",839-839,839,839,1,4,376,2135085,133.42,4767ddf29c9a90ad458c2c722b1d7731710be1b8b880b346a7081497d496397b,ch18_introduction.mp3
+ch18_section_18_1,18.1 Periodicity,839-847,839,847,9,72,7800,48192813,3012.02,f25e5f6a48d1e3dfa72409bad42a1250e6751217e01ef5ba6650453bf769bc83,ch18_section_18_1.mp3
+ch18_section_18_2,18.2 Occurrence and Preparation of the Representative Metals,848-851,848,851,4,25,2644,16535853,1033.46,73da1bb213e49e8a1692ff3882e90e2d6e029ba36825074746f9d3ac9b946ba8,ch18_section_18_2.mp3
+ch18_section_18_3,18.3 Structure and General Properties of the Metalloids,852-858,852,858,7,49,5125,32183853,2011.46,835a5aaea6d1b48688f4e49c91c94b7599f43252b4cef6ba5acb1758ceea0c2d,ch18_section_18_3.mp3
+ch18_section_18_4,18.4 Structure and General Properties of the Nonmetals,859-866,859,866,8,48,5011,29919405,1869.94,723f2363e5b2ff46cfac49a4e6797aa4a80a3cedc3f47f9da80f7b4e7e4e6c77,ch18_section_18_4.mp3
+ch18_section_18_5,"18.5 Occurrence, Preparation, and Compounds of Hydrogen",867-872,867,872,6,39,4011,25369005,1585.54,16fa0ff92320144189050d969ec27dc6f725d3dcca8cb0a4a283ac13689bb083,ch18_section_18_5.mp3
+ch18_section_18_6,"18.6 Occurrence, Preparation, and Properties of Carbonates",873-874,873,874,2,12,1245,8515629,532.20,d5889b542153405afb0be0829cc44ea8232c3f02d8f6c96f8780509bfc9e33b8,ch18_section_18_6.mp3
+ch18_section_18_7,"18.7 Occurrence, Preparation, and Properties of Nitrogen",875-878,875,878,4,39,4082,24000429,1500.00,8dd26b166f862daaef8863fc9fd3e9c70a252baff31c4484056a9f60b6252897,ch18_section_18_7.mp3
+ch18_section_18_8,"18.8 Occurrence, Preparation, and Properties of Phosphorus",879-880,879,880,2,16,1638,10840749,677.52,45df9e9168d6ff2204df67634b9ab5738c0a1a8a5df8594e50ebb09eb1dadf78,ch18_section_18_8.mp3
+ch18_section_18_9,"18.9 Occurrence, Preparation, and Compounds of Oxygen",881-894,881,894,14,97,10280,63159597,3947.45,5678abeede29026dca9c63c6938dc512fb4bad4dc2312e5e338c8df5d322e43d,ch18_section_18_9.mp3
+ch18_section_18_10,"18.10 Occurrence, Preparation, and Properties of Sulfur",895-896,895,896,2,11,1147,6831789,426.96,f9b7a7b93dddd3331b5651aef452f866dc31abb42e933d2160d3a2ef866d419e,ch18_section_18_10.mp3
+ch18_section_18_11,"18.11 Occurrence, Preparation, and Properties of Halogens",897-901,897,901,5,34,3545,22189869,1386.84,6f93ec25b74920fdb9cb90a361ab87e5c65c18101b3c1a315d61d5d3a7ad7944,ch18_section_18_11.mp3
+ch18_section_18_12,"18.12 Occurrence, Preparation, and Properties of the Noble Gases",902-916,902,916,15,11,1215,7693101,480.79,7d378b7d745d791faab9e70f607e20ee396d778a1f98d795717668d26b9cce8a,ch18_section_18_12.mp3
+ch19_introduction,Chapter 19: Transition Metals And Coordination Chemistry — Introduction,917-917,917,917,1,4,396,2355117,147.17,43d94bc7191cfc51c20074917b5512d7b498ec34306e4a0085ed674c3511b3af,ch19_introduction.mp3
+ch19_section_19_1,"19.1 Occurrence, Preparation, and Properties of Transition Metals and Their Compounds",917-929,917,929,13,100,10812,70451757,4403.21,13ff99ee0257792286e95e91ed6729d3ccb9f1256ee8ef957650447ee1391cd4,ch19_section_19_1.mp3
+ch19_section_19_2,19.2 Coordination Chemistry of Transition Metals,930-941,930,941,12,117,12091,68212653,4263.26,6b8a3c647ea04f341dde76587e6b640336b5e20407cd9ec7849afd3574fa67bb,ch19_section_19_2.mp3
+ch19_section_19_3,19.3 Spectroscopic and Magnetic Properties of Coordination Compounds,942-958,942,958,17,64,6629,37714221,2357.11,8288947d4f984aeee07eb5fd6d748ce28288684013b50523963bd30f6519c6f7,ch19_section_19_3.mp3
+ch20_introduction,Chapter 20: Organic Chemistry — Introduction,959-959,959,959,1,5,529,2982189,186.36,47331c3c001bb6ab03bc29daab99d3eeaaf95b729e3173f1bd757a1ef460ac0d,ch20_introduction.mp3
+ch20_section_20_1,20.1 Hydrocarbons,959-976,959,976,18,98,10134,56826285,3551.62,0dc468557414adb424ce054474f6a145359cd8609f4b91d55d8a5ae6f7ca4c86,ch20_section_20_1.mp3
+ch20_section_20_2,20.2 Alcohols and Ethers,977-980,977,980,4,24,2415,14233005,889.54,1d0701004cd5b329f7efc50333b24673ffec68f8bc9f8f32213a2a7d9edd6556,ch20_section_20_2.mp3
+ch20_section_20_3,"20.3 Aldehydes, Ketones, Carboxylic Acids, and Esters",981-985,981,985,5,40,3965,21486381,1342.87,c0883b739171e45ec78361d0127d3e4c2fc54c94a678886f5108809587d3d09f,ch20_section_20_3.mp3
+ch20_section_20_4,20.4 Amines and Amides,986-1002,986,1002,17,41,4388,24624045,1538.98,edef61fabadda45ae94b538f334908116463e7c021ea2d607c7334defd786bcb,ch20_section_20_4.mp3
+ch21_introduction,Chapter 21: Nuclear Chemistry — Introduction,1003-1003,1003,1003,1,6,570,3050925,190.66,02f3ad72bf55b9ec721961178ebd3c0b28da7932f3190925cbd9ca1dbad251c5,ch21_introduction.mp3
+ch21_section_21_1,21.1 Nuclear Structure and Stability,1003-1009,1003,1009,7,39,3883,26085933,1630.34,75060b0be05d014f553eb031e2c8f7902446f9682413ab383ef1c235d459b119,ch21_section_21_1.mp3
+ch21_section_21_2,21.2 Nuclear Equations,1010-1012,1010,1012,3,21,2130,15147693,946.70,45ff55083cf273cbde82548726ea3957c638310aeabfb0e1a3fec61090f40764,ch21_section_21_2.mp3
+ch21_section_21_3,21.3 Radioactive Decay,1013-1022,1013,1022,10,85,8839,56029485,3501.82,62ad7501908e05779fca3a64d7b1f6bddb700a4decd853c3acdce8983d6e5243,ch21_section_21_3.mp3
+ch21_section_21_4,21.4 Transmutation and Nuclear Energy,1023-1035,1023,1035,13,96,9641,58511277,3656.93,5a013ccd4938e703069b3d9f02523dc7c1094e731a927a2e7992001777b68b79,ch21_section_21_4.mp3
+ch21_section_21_5,21.5 Uses of Radioisotopes,1036-1039,1036,1039,4,31,3125,18547629,1159.20,21ccbc5f886d2a226114cef2d043248446eda18f0d462e1599ba68804bd4186a,ch21_section_21_5.mp3
+ch21_section_21_6,21.6 Biological Effects of Radiation,1040-1056,1040,1056,17,56,5599,32448429,2028.00,0b2ca1a05f0de5d19c477ff64e3be5c56841d0d1f0eee587fe7891cba491ef6c,ch21_section_21_6.mp3
+backmatter_back_137,Appendix A: The Periodic Table,1057-1058,1057,1058,2,5,501,2815149,175.92,92dea7ad757d68ee9084bec478a2f4e1fc6b297270c723887581aace3ce57818,backmatter_back_137.mp3
+backmatter_back_138,Appendix B: Essential Mathematics,1059-1066,1059,1066,8,16,1566,11624109,726.48,36ffca319c39225c602c97569dcd5f58349d2171a0bbbaa72d1fb4722b290c04,backmatter_back_138.mp3
+backmatter_back_139,Appendix C: Units and Conversion Factors,1067-1070,1067,1070,4,7,605,4299309,268.68,91ffd4533cb3f956619dd5cc9d140d11391630c05ee28bd9d78e5bc6bbafe6a3,backmatter_back_139.mp3
+backmatter_back_140,Appendix D: Fundamental Physical Constants,1071-1072,1071,1072,2,3,232,2102445,131.38,555abab5b951f944665c6798e9fed4eb1bddd36d9de15a39cd1ffae8038704df,backmatter_back_140.mp3
+backmatter_back_141,Appendix E: Water Properties,1073-1078,1073,1078,6,16,1518,10360749,647.52,7e3fcd278e8c70dfeafb8ba3b9ad10a1544fe80b284259c88daf20eff206d964,backmatter_back_141.mp3
+backmatter_back_142,Appendix F: Composition of Commercial Acids and Bases,1079-1080,1079,1080,2,2,228,1539117,96.17,ad4c910ff4f69304375dd4bce5080d05fea16c779203b91e645d3575c21a37ef,backmatter_back_142.mp3
+backmatter_back_143,Appendix G: Standard Thermodynamic Properties for Selected Substances,1081-1098,1081,1098,18,31,3480,38021421,2376.31,f74937ce7bd8aced0c57764befc6ba92fdc3e4ebd69332ead1090f2f3b6695f3,backmatter_back_143.mp3
+backmatter_back_144,Appendix H: Ionization Constants of Weak Acids,1099-1102,1099,1102,4,5,401,2711469,169.44,daa0ab57fb7e4c84aa6d5bf72221350bb641a22e36554d21ba6ddd0380a1f5ca,backmatter_back_144.mp3
+backmatter_back_145,Appendix I: Ionization Constants of Weak Bases,1103-1104,1103,1104,2,1,103,695853,43.46,924e16a4617f328d201e3fe105c9914ab8b7d18e346488a0c209cff7f45f08c4,backmatter_back_145.mp3
+backmatter_back_146,Appendix J: Solubility Products,1105-1110,1105,1110,6,8,794,7008429,438.00,e57fb92e009c5a631f179e2153119b289adc35846ce78f9d2a7db3a6a68d3810,backmatter_back_146.mp3
+backmatter_back_147,Appendix K: Formation Constants for Complex Ions,1111-1112,1111,1112,2,3,207,2509485,156.82,b2a20241dc4d3e611d9a81ac0e1ad6bfe592ad9ac1852a816e34513de55bf917,backmatter_back_147.mp3
+backmatter_back_148,Appendix L: Standard Electrode (Half-Cell) Potentials,1113-1118,1113,1118,6,7,718,12493869,780.84,a8b1bbd8cab8d92b95d1073ff39e337e241b51ebaca87a904b6f39aaf56b87aa,backmatter_back_148.mp3
+backmatter_back_149,Appendix M: Half-Lives for Several Radioactive Isotopes,1119-1120,1119,1120,2,6,565,5366829,335.40,e719a74168f26c586cc5a031274e686cbc8a63d95b1c70faa6e1aecbd60493ce,backmatter_back_149.mp3
+backmatter_back_150_part1,Answer Key — Part 1 of 3,1121-1182,1121,1182,62,90,9319,64603053,4037.66,c692095da8bc8831f47ac57018fc41d814df913ad97f2eff70e05993768667ca,backmatter_back_150_part1.mp3
+backmatter_back_150_part2,Answer Key — Part 2 of 3,1121-1182,1121,1182,0,92,9746,64859565,4053.70,a840f4e17f5b4cb823d4c5fb375af9cf29256a55fab17d8fb34afba764012659,backmatter_back_150_part2.mp3
+backmatter_back_150_part3,Answer Key — Part 3 of 3,1121-1182,1121,1182,0,95,9884,63896109,3993.48,7bbd579bc08f8c8da816f6dfbf2bffd3b2492cf4839776a8cd6e97aa4ec2365c,backmatter_back_150_part3.mp3
+backmatter_back_151,Index,1183-1189,1183,1189,7,22,2504,26499117,1656.17,b4d285f7cfc702eb0e998ffc39aedac662d868d25f4a55e40d189f162810ed95,backmatter_back_151.mp3
